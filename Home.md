@@ -1,0 +1,1 @@
+https://github.com/git-for-windows/git/releases/tag/v2.6.1.windows.1
